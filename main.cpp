@@ -11,8 +11,8 @@ int main() {
     do {
         cout << endl;
         cout << "MENU" << endl;
-        cout << "1. Tambah daerah (vertex)" << endl;
-        cout << "2. Tambah jalan (edge + bobot)" << endl;
+        cout << "1. Tambah daerah " << endl;
+        cout << "2. Tambah jalan " << endl;
         cout << "3. Tampilkan graph" << endl;
         cout << "4. Cari rute terpendek" << endl;
         cout << "0. Keluar" << endl;
@@ -20,7 +20,7 @@ int main() {
         cin >> pilihan;
 
         if (pilihan == 1) {
-            cout << "Nama daerah (tanpa spasi, pakai _ kalau perlu) : ";
+            cout << "Nama daerah : ";
             cin >> a;
             tambahVertex(G, a);
         } else if (pilihan == 2) {
